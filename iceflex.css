@@ -1,0 +1,293 @@
+* {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: hsla(75, 15%, 5%, 0.971);
+
+            color: hsl(0, 44%, 5%);
+
+        }
+
+        /* Header */
+
+        header {
+
+            background-color: hsl(140, 17%, 7%);
+
+            padding: 25px;
+
+            text-align: center;
+
+            color: hsl(64, 90%, 49%);
+
+        }
+
+        header h1 {
+
+            font-size: 32px;
+
+            margin-bottom: 15px;
+
+        }
+
+        /* Navigation */
+
+        nav {
+
+            background-color: hsl(58, 91%, 45%);
+
+            padding: 15px;
+
+        }
+
+
+
+        nav ul {
+
+            list-style: none;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 40px;
+
+        }
+
+
+
+        nav a {
+
+            text-decoration: none;
+
+            color: hsl(0, 93%, 50%);
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+        }
+
+
+
+        nav a:hover {
+
+            color: rgb(216, 216, 7);
+
+        }
+
+
+
+        /* Main Section */
+
+
+
+        .container {
+
+            padding: 40px 30px;
+
+        }
+
+
+
+        .section-title {
+
+            text-align: center;
+
+            color: #e7e054;
+
+            font-size: 28px;
+
+            margin-bottom: 35px;
+
+        }
+
+
+
+        /* Ice Cream Cards */
+
+
+
+        .car-container {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: stretch;
+
+            flex-wrap: wrap;
+
+            gap: 30px;
+
+        }
+
+
+
+        .car-card {
+
+            width: 250px;
+
+            background-color: white;
+
+            border-radius: 15px;
+
+            overflow: hidden;
+
+            text-align: center;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+            transition: transform 0.3s;
+
+        }
+
+
+
+        .car-card:hover {
+
+            transform: translateY(-10px);
+
+        }
+
+
+
+        .car-card img {
+
+            width: 100%;
+
+            height: 190px;
+
+            object-fit: cover;
+
+        }
+
+
+
+        .card-content {
+
+            padding: 20px;
+
+        }
+
+
+
+        .card-content h3 {
+
+            color: #14050a;
+
+            font-size: 21px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+
+        .price {
+
+            color: #e70ea9;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+        }
+
+
+
+        /* Offers Section */
+
+
+
+        .offers {
+
+            background-color: hsl(141, 83%, 45%);
+
+            padding: 40px 20px;
+
+            text-align: center;
+
+            margin-top: 30px;
+
+        }
+
+
+
+        .offers h2 {
+
+            color: #e0ec08;
+
+            margin-bottom: 15px;
+
+        }
+
+
+
+        .offers p {
+
+            font-size: 18px;
+
+        }
+
+
+
+        /* Contact Section */
+
+
+
+        .contact {
+
+            padding: 35px 20px;
+
+            color: hsl(60, 17%, 98%);
+
+            text-align: center;
+
+        }
+
+
+
+        .contact h2 {
+
+            color: hsl(63, 91%, 50%);
+
+            margin-bottom: 15px;
+
+        }
+
+
+
+        /* Footer */
+
+
+
+        footer {
+
+            background-color: hsl(53, 95%, 47%);
+
+            color: white;
+
+            text-align: center;
+
+            padding: 20px;
+
+        }
